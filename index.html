@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leo Fitness Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">LEO FITNESS ACADEMY</div>
+    <p>Train Smart. Stay Strong. Live Healthy.</p>
+    <h1>Build strength. Build confidence.</h1>
+    <p>Simple, practical fitness lessons you can follow at home.</p>
+    <a class="button" href="https://paystack.shop/pay/tcj0s0gdjv" target="_blank" rel="noopener">Join Premium — ₦10,000/month</a>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Member access</h2>
+      <p>Create an account or sign in with the same email address you use at Paystack checkout.</p>
+      <form id="auth-form">
+        <input id="email" type="email" placeholder="Email address" required>
+        <input id="password" type="password" placeholder="Password (minimum 6 characters)" minlength="6" required>
+        <div class="actions">
+          <button type="submit" id="signup">Create account</button>
+          <button type="button" id="signin">Sign in</button>
+          <button type="button" id="signout" class="secondary">Sign out</button>
+        </div>
+      </form>
+      <p id="auth-message" role="status"></p>
+      <p id="member-status">You are browsing as a visitor.</p>
+    </section>
+    <section class="panel">
+      <h2>Fitness lessons</h2>
+      <p>Free lessons are available to everyone. Premium lessons require an active membership.</p>
+      <div id="lessons"><p>Loading lessons…</p></div>
+    </section>
+    <section class="panel">
+      <h2>Need help?</h2>
+      <p>WhatsApp: <a href="https://wa.me/2348037400759">08037400759</a></p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Leo Fitness Academy</footer>
+</body>
+</html>

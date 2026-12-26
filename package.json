@@ -1,0 +1,8 @@
+{
+  "name": "leo-fitness-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter website for Leo Fitness Academy",
+  "dependencies": {},
+  "devDependencies": {}
+}

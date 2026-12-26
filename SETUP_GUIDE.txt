@@ -1,0 +1,40 @@
+LEO FITNESS ACADEMY — SETUP GUIDE
+
+Your Supabase Project URL and Publishable key have been added to config.js.
+
+WHAT THIS PACKAGE IS
+This is a starter website/source package. It is not yet deployed, and it does not
+yet provide production-ready paid membership activation. The Paystack button opens
+your supplied checkout page. The webhook included here verifies Paystack signatures
+and acknowledges events, but does NOT activate memberships yet.
+
+1. DATABASE
+Your Supabase project already contains profiles, lessons and memberships tables.
+You previously confirmed these tables, RLS policies and the new-user profile
+trigger exist. Do not rerun schema.sql blindly. It is included as a reference for
+a fresh setup only.
+
+2. DEPLOYMENT
+Deploy this folder to Netlify (for example, by uploading it to a Git repository
+and connecting that repository to Netlify). The website is static and the webhook
+function needs Netlify Functions.
+
+3. SECRETS
+When the backend is ready, add secrets directly in Netlify site environment
+variables. Never put PAYSTACK_SECRET_KEY or SUPABASE_SERVICE_ROLE_KEY in config.js,
+the browser, or this chat.
+
+4. PAYSTACK
+The current Premium button points to your checkout page:
+https://paystack.shop/pay/tcj0s0gdjv
+Test the checkout in Paystack before sharing it with customers.
+
+5. IMPORTANT SECURITY LIMITATION
+Premium lesson rows are not exposed by the current public SELECT policy, but the
+frontend shown here is only a starter. Do not put private premium video URLs in
+public records or assume payment automatically unlocks access. Use private video
+storage/signed URLs and a tested server-side membership workflow before launch.
+
+NEXT STEP
+First download and keep this ZIP. Then we can deploy the free website and finish
+the secure Paystack-to-membership activation workflow carefully.
